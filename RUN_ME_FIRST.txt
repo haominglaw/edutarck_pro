@@ -1,0 +1,20 @@
+EduTrack Pro - Quick Setup
+
+1. Install Node.js (LTS version)
+   https://nodejs.org
+
+2. Open Terminal / CMD in this project folder
+
+3. Run these commands ONE BY ONE:
+
+npm install
+
+npm run dev
+
+4. Open the local URL shown in terminal
+(Usually http://localhost:3000 or similar)
+
+If database issues happen, make sure database.sqlite stays in the project folder.
+
+If npm install fails, try:
+npm install --legacy-peer-deps

@@ -1,0 +1,6 @@
+{
+  "name": "EduTrack Pro: Secure Student Records",
+  "description": "A modern, secure student record management system with full CRUD capabilities, RBAC, and SQL injection prevention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
